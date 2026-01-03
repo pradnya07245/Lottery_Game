@@ -1,0 +1,18 @@
+.ticket{
+    border: 1px solid rgb(159, 242, 35);
+    border-radius: 14px;
+}
+h1{
+    color: orangered;
+}
+h5{
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: xx-large;
+}
+button{
+    border: none;
+    color: white;
+    background-color: orangered;
+    font-weight: bold;
+}
